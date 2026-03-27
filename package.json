@@ -38,9 +38,9 @@
     "vite": "^8.0.0-beta.13"
   },
   "build": {
-    "appId": "com.software.app",
-    "productName": "Software",
-    "artifactName": "Software.exe",
+    "appId": "com.kiosco.cajero",
+    "productName": "Kiosco Cajero",
+    "artifactName": "KioscoCajero_Instalador.exe",
     "win": {
       "target": "nsis"
     },

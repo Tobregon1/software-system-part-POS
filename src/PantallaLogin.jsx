@@ -34,7 +34,7 @@ export default function PantallaLogin({ alIngresar, config }) {
                         <img src="/logo2.png" alt="PILLAR Logo" style={{ height: '120px', marginBottom: '1rem', filter: 'drop-shadow(0 0 10px rgba(0,0,0,0.5))' }} />
                     )}
                     <h1 style={{ fontSize: '1.8rem', color: 'white' }}>{config.nombreNegocio}</h1>
-                    <p style={{ color: 'var(--text-secondary)', marginTop: '0.5rem' }}>Sistema de Gestión Integral</p>
+                    <p style={{ color: 'var(--text-secondary)', marginTop: '0.5rem' }}>Módulo de Ventas y Cobro</p>
                 </div>
 
                 <form onSubmit={manejarLogin} style={{ display: 'grid', gap: '1.25rem', textAlign: 'left' }}>
@@ -73,7 +73,7 @@ export default function PantallaLogin({ alIngresar, config }) {
                     </button>
 
                     <p style={{ textAlign: 'center', fontSize: '0.8rem', color: 'var(--text-secondary)', opacity: 0.6 }}>
-                        Versión Empresarial v3.0
+                        Punto de Venta Cajero v1.0
                     </p>
                 </form>
             </div>

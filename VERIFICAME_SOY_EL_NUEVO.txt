@@ -1,0 +1,3 @@
+SOY EL NUEVO SISTEMA - KIOSCO CAJERO.
+Si ves este archivo, estás en la carpeta correcta.
+Por favor, asegúrate de borrar la carpeta 'node_modules' y 'dist' antes de volver a construir.

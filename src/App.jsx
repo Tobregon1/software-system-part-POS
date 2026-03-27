@@ -147,7 +147,7 @@ function App() {
         <main className="app-shell-main" style={{ display: 'flex', flexDirection: 'column', width: '100%', overflow: 'hidden' }}>
           <header className="top-header no-print" style={{ height: '80px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: sidebarOpen ? '0 1.5rem' : '0 1.5rem 0 4.5rem', borderBottom: '1px solid rgba(255,255,255,0.05)', transition: 'padding 0.3s' }}>
             <h2 style={{ margin: 0, fontSize: '1.5rem', fontWeight: 'bold', color: 'white', letterSpacing: '1px' }}>
-              {config.nombreNegocio}
+              {config.nombreNegocio} <span style={{ fontSize: '0.7rem', verticalAlign: 'middle', background: '#3b82f6', padding: '2px 8px', borderRadius: '4px', marginLeft: '10px' }}>CAJERO V1</span>
             </h2>
             <div
               className="user-profile"
